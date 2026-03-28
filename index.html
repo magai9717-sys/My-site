@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Мой Персональный Сайт</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f0f2f5;
+            color: #333;
+            text-align: center;
+        }
+        header {
+            background: linear-gradient(135deg, #007bff, #0056b3);
+            color: white;
+            padding: 40px 20px;
+        }
+        .container {
+            max-width: 800px;
+            margin: 20px auto;
+            background: white;
+            padding: 20px;
+            border-radius: 15px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+        }
+        h1 { margin-bottom: 10px; }
+        .skills {
+            display: flex;
+            justify-content: center;
+            gap: 10px;
+            flex-wrap: wrap;
+            margin-top: 20px;
+        }
+        .skill-badge {
+            background: #e7f3ff;
+            color: #007bff;
+            padding: 8px 15px;
+            border-radius: 20px;
+            font-weight: bold;
+            font-size: 14px;
+        }
+        .contact-btn {
+            display: inline-block;
+            margin-top: 30px;
+            padding: 12px 25px;
+            background-color: #28a745;
+            color: white;
+            text-decoration: none;
+            border-radius: 5px;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Привет! Я начинающий разработчик</h1>
+        <p>Изучаю Python, JavaScript и создаю крутые проекты</p>
+    </header>
+
+    <div class="container">
+        <h2>Обо мне</h2>
+        <p>Я учусь в 8 классе, увлекаюсь программированием, спортом и шахматами. Свободно владею русским и английским языками.</p>
+        
+        <h3>Мои навыки:</h3>
+        <div class="skills">
+            <span class="skill-badge">Python</span>
+            <span class="skill-badge">JavaScript</span>
+            <span class="skill-badge">HTML/CSS</span>
+            <span class="skill-badge">Английский язык</span>
+        </div>
+
+        <a href="mailto:твой-email@gmail.com" class="contact-btn">Написать мне</a>
+    </div>
+
+</body>
+</html>
